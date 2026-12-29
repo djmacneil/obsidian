@@ -1,6 +1,0 @@
-filters:
-  and:
-    - file.tags.contains("clippings")
-views:
-  - type: table
-    name: View
